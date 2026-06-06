@@ -1,11 +1,27 @@
-import './App.css'
+import Nav from "./components/Nav"
+import Hero from "./components/Hero"
+import About from "./components/About"
+import Services from "./components/Services"
+import Technologies from "./components/Technologies"
+import Projects from "./components/Projects"
+import Team from "./components/Team"
+import Contact from "./components/Contact"
+import JoinUs from "./components/JoinUs"
+import Footer from "./components/Footer"
 
-function App() {
+export default function App() {
   return (
-    <div className="text-3xl font-bold text-blue-500">
-      Tailwind is working!
-    </div>
-  )
+    <>
+      <Nav />
+      <Hero />
+      <About />
+      <Services />
+      <Technologies />
+      <Projects />
+      <Team />
+      <Contact />
+      <JoinUs />
+      <Footer />
+    </>
+  );
 }
-
-export default App
